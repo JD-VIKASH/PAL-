@@ -1,0 +1,11 @@
+{
+    "department": "Computer Science and Engineering",
+    "source": "PSNA College Website",
+    "document_type": "department_information",
+    "source_url": "https://www.psnacet.edu.in/cse/about.php",
+    "sections": [
+        "About",
+        "Vision",
+        "Mission"
+    ]
+}

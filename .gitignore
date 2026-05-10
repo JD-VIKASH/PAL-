@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# VS Code
+.vscode/
+
+# Ignore large vector database files if you plan to generate them dynamically, 
+# but for a demo, you might want to keep them. We will allow data/ for now, 
+# but ignore standard python noise.

@@ -1,0 +1,11 @@
+{
+    "department": "Civil Engineering",
+    "source": "PSNA College Website",
+    "document_type": "department_information",
+    "source_url": "https://www.psnacet.edu.in/civil/about.php",
+    "sections": [
+        "About",
+        "Vision",
+        "Mission"
+    ]
+}
